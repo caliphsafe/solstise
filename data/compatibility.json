@@ -1,0 +1,80 @@
+{
+  "note": "These are only merchant-published deck-width ranges. Other fit checks require additional verified specifications. null means source gives an open bound, not universal compatibility.",
+  "trucks": [
+    {
+      "productId": "631bc01d206fa43cbf52b122",
+      "slug": "thunder-trucks-hollow-lights-ii-polished",
+      "sourceUrl": "https://www.solsticeskateboarding.com/trucks-wheels-1/thunder-trucks-hollow-lights-ii-polished",
+      "sourceText": "HOLLOW LIGHTS: \nLESS WEIGHT - MORE STRENGTH\nPREMIUM GRADE HOLLOW KINGPINS\nEXTRA STRONG REINFORCED HOLLOW AXLES\nCUSTOM FORGED ALUMINUM BASEPLATES\nLIGHTNING QUICK RESPONSE & CONTROL\nGUARANTEED FOR LIFE\nSOLD AS PAIR so click one for quantity\nSIZES:\n147: 8.0\"Axle - For boards 7.9\" - 8.12\"\n148: 8.25\" Axle - For boards 8.12\"-8.38\"\n149: 8.5\" Axle - For boards 8.38\" - 8.62\"\n151: 8.75\" Axle - For boards 8.62\" -8.86\"\n161 : 9.125\" Axle - For boards 8.9\" and up",
+      "option": "Size",
+      "unit": "inches",
+      "ranges": [
+        {
+          "value": "147",
+          "axleWidth": 8,
+          "deckMin": 7.9,
+          "deckMax": 8.12
+        },
+        {
+          "value": "148",
+          "axleWidth": 8.25,
+          "deckMin": 8.12,
+          "deckMax": 8.38
+        },
+        {
+          "value": "149",
+          "axleWidth": 8.5,
+          "deckMin": 8.38,
+          "deckMax": 8.62
+        },
+        {
+          "value": "151",
+          "axleWidth": 8.75,
+          "deckMin": 8.62,
+          "deckMax": 8.86
+        },
+        {
+          "value": "161",
+          "axleWidth": 9.125,
+          "deckMin": 8.9,
+          "deckMax": null
+        }
+      ]
+    },
+    {
+      "productId": "65f4a8fe76d8e45fc30019d9",
+      "slug": "venture-trucks-standard-high",
+      "sourceUrl": "https://www.solsticeskateboarding.com/trucks-wheels-1/venture-trucks-standard-high",
+      "sourceText": "Polished Truck from Venture.  Sold as a pair so select 1 for quantity\nsizes 5.0-6.1\n5.0 Fits size 8\u201d and below. 5.25 fits 8\u201d-8.12\u201d sized deck.  5.6 fits 8.12\u201d-8.3\u201d sized deck. 5.8 fits 8.4\u201d-8.6\u201d sized deck. 6.1 fits 8.75\u201d and up.",
+      "option": "Size",
+      "unit": "inches",
+      "ranges": [
+        {
+          "value": "5.0",
+          "deckMin": null,
+          "deckMax": 8
+        },
+        {
+          "value": "5.25",
+          "deckMin": 8,
+          "deckMax": 8.12
+        },
+        {
+          "value": "5.6",
+          "deckMin": 8.12,
+          "deckMax": 8.3
+        },
+        {
+          "value": "5.8",
+          "deckMin": 8.4,
+          "deckMax": 8.6
+        },
+        {
+          "value": "6.1",
+          "deckMin": 8.75,
+          "deckMax": null
+        }
+      ]
+    }
+  ]
+}

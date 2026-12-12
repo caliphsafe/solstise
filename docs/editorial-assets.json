@@ -1,0 +1,82 @@
+[
+  {
+    "name": "mindflowers-deck",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/1782235619304-8W2L3CE43PEJV6XY5Q8J/thumbnail-7.jpg?format=1500w",
+    "alt": "Solstice x Mind Flowers skateboard deck on grass",
+    "path": "/assets/editorial/mindflowers-deck.webp",
+    "width": 1080,
+    "height": 1440
+  },
+  {
+    "name": "nbma-harpoon",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/1662681093077-ICEYYOQLNRP5XHTIDJX9/Screen+Shot+2022-09-08+at+7.49.56+PM.png?format=1500w",
+    "alt": "NBMA harpoon pullover hooded sweatshirt in black",
+    "path": "/assets/editorial/nbma-harpoon.webp",
+    "width": 678,
+    "height": 535
+  },
+  {
+    "name": "paul-revere",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/1709841862680-NBKGJ9VILG56OGAYK9F8/DB94C1D4-2164-4628-8BEE-FD6970F64367?format=1500w",
+    "alt": "Solstice x NBMA Paul Revere hooded sweatshirt in black",
+    "path": "/assets/editorial/paul-revere.webp",
+    "width": 1350,
+    "height": 1800
+  },
+  {
+    "name": "shoe-wall",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/1698102428814-Q6BVHKCE4FSJMHDVIXFA/Screen+Shot+2023-10-23+at+6.59.20+PM.png?format=1500w",
+    "alt": "Skate shoes on the wall at Solstice",
+    "path": "/assets/editorial/shoe-wall.webp",
+    "width": 1328,
+    "height": 877
+  },
+  {
+    "name": "parts-wall",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/1714514783510-O18M71U47SSFA1IF7AHJ/Screen+Shot+2024-04-30+at+6.06.08+PM.png?format=1500w",
+    "alt": "Skateboard trucks and wheels at Solstice",
+    "path": "/assets/editorial/parts-wall.webp",
+    "width": 963,
+    "height": 687
+  },
+  {
+    "name": "floral-hats",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/01c59ede-67cf-494d-af8d-88c999fb118c/IMG_9096.jpg?format=1000w",
+    "alt": "Solstice embroidered floral snapback hats",
+    "path": "/assets/editorial/floral-hats.webp",
+    "width": 1000,
+    "height": 1076
+  },
+  {
+    "name": "shop-graphic",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/1761136209035-A1KBE2CD78K0ZP243FMI/Screenshot+2025-10-22+at+7.56.04%E2%80%AFAM.png",
+    "alt": "Screenshot 2025-10-22 at 7.56.04\u202fAM.png",
+    "path": "/assets/editorial/shop-graphic.webp",
+    "width": 878,
+    "height": 690
+  },
+  {
+    "name": "logo-black",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/926023e0-e733-411d-8774-e9238dea60e9/logo-black.png",
+    "alt": "Solstice official wordmark",
+    "path": "/assets/editorial/logo-black.webp",
+    "width": 1000,
+    "height": 346
+  },
+  {
+    "name": "solstice-mark",
+    "url": "https://images.squarespace-cdn.com/content/v1/5a0f8ffcaeb6259e50c0cbd2/1590168497546-PRNHTIPKU328Z76V6I7U/Solstice+image.png",
+    "alt": "Solstice official social mark",
+    "path": "/assets/editorial/solstice-mark.webp",
+    "width": 516,
+    "height": 522
+  },
+  {
+    "name": "25-years-video",
+    "url": "https://i.ytimg.com/vi/RS9bsG5VbD4/hqdefault.jpg",
+    "alt": "25 Years of Solstice official video thumbnail",
+    "path": "/assets/editorial/25-years-video.webp",
+    "width": 480,
+    "height": 360
+  }
+]

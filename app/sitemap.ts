@@ -1,0 +1,1 @@
+import type{MetadataRoute}from'next';import{products,siteUrl}from'@/lib/catalog';export default function sitemap():MetadataRoute.Sitemap{return['','/shop','/solstice','/team','/archives','/build-a-board','/the-shop','/policies',...products.map(p=>'/products/'+p.slug)].map(path=>({url:siteUrl+path,changeFrequency:'weekly' as const,priority:path?0.7:1}))}

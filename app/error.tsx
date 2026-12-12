@@ -1,0 +1,1 @@
+'use client';export default function Error({reset}:{reset:()=>void}){return <section className="empty-state section-pad"><h1>LET’S TRY<br/>THAT AGAIN.</h1><p>Something interrupted this page.</p><button className="button" onClick={reset}>RELOAD THE PAGE</button></section>}

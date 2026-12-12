@@ -1,0 +1,13 @@
+import data from '@/data/catalog.json';
+export type Variant={id:string;sku?:string;attributes:Record<string,string>;price:number;salePrice:number|null;available:boolean;stock:number|null;unlimited:boolean};
+export type Product={id:string;slug:string;title:string;sourceUrl:string;collection:string;category:string;brand:string;description:string;images:{src:string;alt:string;originalUrl:string}[];options:{name:string;values:string[]}[];variants:Variant[];tags:string[];available:boolean;price:number;originalPrice:number|null;addedOn:number;widths:string[]};
+export const products = (Array.isArray(data)?data:(data as {products:unknown[]}).products) as Product[];
+export const money=(n:number)=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n);
+export const priceOf=(v:Variant)=>v.salePrice??v.price;
+export const isLocal=(p:Product)=>/solstice|nbma/i.test(p.title+' '+p.brand+' '+p.tags.join(' '));
+export const decks=products.filter(p=>p.category==='Skateboards'&&!/complete/i.test(p.title));
+export const latest=[...products].sort((a,b)=>b.addedOn-a.addedOn);
+export const categories=['Skateboards','Clothing','Shoes','Trucks','Wheels','Bearings','Grip Tape','Hardware','Accessories'];
+export const nav=[['Shop','/shop'],['Solstice / NBMA','/solstice'],['Build a Board','/build-a-board'],['Team','/team'],['Archives','/archives'],['The Shop','/the-shop']];
+export const riders=['Jarrod Pimental','Anthony Shetler','Dicky J','Jay Vasconcellos','Tom Garafalo','Christian Kenney','Pat Nunes','Kaelyn Walsh'];
+export const siteUrl=process.env.NEXT_PUBLIC_SITE_URL || 'https://www.solsticeskateboarding.com';

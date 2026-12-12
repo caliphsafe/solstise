@@ -1,0 +1,1 @@
+import Link from'next/link';export default function NotFound(){return <section className="empty-state section-pad"><p className="eyebrow">404 / WRONG TURN.</p><h1>THIS SPOT<br/>ISN’T HERE.</h1><p>Head back to the shop. There’s plenty to explore.</p><Link className="button" href="/shop">BACK TO THE GOODS</Link></section>}
